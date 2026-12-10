@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BTS ARIRANG IN CINEMAS · Escazú</title><meta name="theme-color" content="#000000"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
+<header class="hero" id="inicio"><video autoplay muted loop playsinline aria-hidden="true" src="assets/fondo.mp4"></video>
+<div class="hero-in"><h1>BTS ARIRANG<br>IN CINEMAS</h1><p class="fecha"><time datetime="2026-12-29">29/12/2026</time> Escazú</p><p>La función dura solo un día. Crea tu Polaroid y llévatela contigo.</p><a class="btn rojo" href="#booth">CREA UN RECUERDO</a></div></header>
+<main>
+<section id="booth" class="booth"><div><h2>Photo Booth</h2><p>Activa tu cámara o sube una foto. Arrástrala para encuadrarla. Tu foto nunca sale de este dispositivo.</p>
+<div class="botones"><button class="btn rojo" id="activar">ACTIVAR CÁMARA</button><button class="btn" id="girar" hidden>Cambiar cámara</button><button class="btn rojo" id="tomar" hidden>TOMAR FOTO</button><label class="btn">SUBIR FOTO<input type="file" id="subir" accept="image/*" class="sr"></label><button class="btn" id="repetir" disabled>REPETIR FOTO</button></div>
+<label class="zoom">Zoom <input type="range" id="zoom" min="1" max="3" step="any" value="1" disabled></label>
+<p id="estado" role="status"></p><button class="btn rojo ancho" id="bajar" disabled>DESCARGAR MI POLAROID</button></div>
+<div><canvas id="lienzo" width="1620" height="2025" tabindex="0" aria-label="Vista previa de tu Polaroid. Usa las flechas para mover la foto."></canvas><video id="camara" muted playsinline autoplay class="sr" aria-hidden="true"></video></div></section>
+<section id="bts" class="bts"><h2>¿Lo sabías?</h2><div id="datos" class="datos"></div><div id="integrantes"></div></section>
+<section id="quiz"><h2>Quiz BTS</h2><div id="juego"></div></section>
+<section id="fanchants" class="fanchants"><h2>Fanchants</h2><div id="lista-fanchants"></div></section>
+<section id="recuerdos" class="recuerdos"><h2>Guarda este día</h2><ul><li>Hay momentos que se recuerdan con la persona que cantaba a tu lado.</li><li>Siete voces, una sala y tu propia historia.</li><li>Cuando vuelvas a ver esta foto, que suene todo otra vez.</li></ul><p>Descarga tu Polaroid y compártela en tus redes.</p><a class="btn rojo" href="#booth">Crear mi Polaroid</a></section>
+</main>
+<footer><strong>BTS ARIRANG IN CINEMAS<br>ESCAZÚ <span>29/12/2026</span></strong><p>Gracias por venir. Nos vemos en la próxima función.</p><nav><a href="#inicio">Inicio</a><a href="#booth">Photo Booth</a><a href="#bts">¿Lo sabías?</a><a href="#quiz">Quiz</a><a href="#fanchants">Fanchants</a><a href="#recuerdos">Recuerdos</a></nav><small>Esta página fue diseñada por un fan @_d3yron_</small></footer>
+<dialog id="resultado" aria-label="Tu Polaroid"><img id="final" alt="Tu Polaroid terminada"><button class="btn rojo" id="guardar">GUARDAR O COMPARTIR</button><a class="btn" id="descargar" download="bts-arirang-escazu.png">DESCARGAR PNG</a><p>¿No se guardó? Mantén presionada la imagen y elige guardarla.</p><form method="dialog"><button class="btn">Cerrar</button></form></dialog>
+<script src="fanchants.js"></script><script src="app.js"></script></body></html>
